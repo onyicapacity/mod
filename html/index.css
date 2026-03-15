@@ -1,0 +1,19 @@
+body { font-family: sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; padding: 20px; }
+.container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 400px; }
+header, .mood-tracker, .task-manager { margin-bottom: 20px; }
+input, select, button { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; }
+button { background-color: #5c67f2; color: white; border: none; cursor: pointer; }
+ul { list-style-type: none; padding: 0; }
+li { background: #eee; margin: 5px 0; padding: 10px; display: flex; justify-content: space-between; align-items: center; }
+.completed { text-decoration: line-through; color: gray; }
+.delete-btn { background-color: #ff4d4d; width: auto; padding: 5px 10px; }
+
+
+
+
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+input, select, button { width: 90%; padding: 10px; margin: 10px 0; }
+ul { list-style-type: none; padding: 0; text-align: left; }
+li { background: #eee; margin: 5px 0; padding: 10px; display: flex; justify-content: space-between; }
+.completed { text-decoration: line-through; color: gray; }
